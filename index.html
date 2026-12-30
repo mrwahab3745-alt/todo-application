@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Daily Tasks</title>
+  <!-- Uncomment the line below in Part 2 -->
+  <!-- <link rel="stylesheet" href="css/style.css"> -->
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>My Daily Tasks</h1>
+      <p>Organize and track your daily tasks efficiently.</p>
+    </header>
+
+    <main>
+      <!-- Add Task Form -->
+      <section class="form-section" aria-label="Add a new task">
+        <form class="task-form">
+          <div class="form-group title-group">
+            <label for="task-title">Task Title</label>
+            <input type="text" id="task-title" placeholder="Enter a new task..." required>
+          </div>
+
+          <div class="form-group">
+            <label for="due-date">Due Date</label>
+            <input type="date" id="due-date" required>
+          </div>
+
+          <div class="form-group">
+            <label for="priority">Priority</label>
+            <select id="priority">
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn-add">Add Task</button>
+        </form>
+      </section>
+
+      <!-- Filter Buttons -->
+      <section class="filter-section" aria-label="Filter tasks">
+        <button type="button" class="filter-btn active">All</button>
+        <button type="button" class="filter-btn">Active</button>
+        <button type="button" class="filter-btn">Completed</button>
+      </section>
+
+      <!-- Task List (5 Sample Tasks) -->
+      <section class="task-list-section" aria-label="Task list">
+        <ul class="task-list">
+          <li class="task-item">
+            <div class="task-info">
+              <input type="checkbox" id="task-1">
+              <label for="task-1" class="task-title">Complete HTML structure for Todo App</label>
+              <span class="badge priority-high">High</span>
+              <span class="due-date">Due: 2026-12-30</span>
+            </div>
+            <div class="task-actions">
+              <button type="button" class="btn-edit">Edit</button>
+              <button type="button" class="btn-delete">Delete</button>
+            </div>
+          </li>
+
+          <li class="task-item completed">
+            <div class="task-info">
+              <input type="checkbox" id="task-2" checked>
+              <label for="task-2" class="task-title">Watch DigiSkills Week 1 Lecture</label>
+              <span class="badge priority-low">Low</span>
+              <span class="due-date">Due: 2026-12-28</span>
+            </div>
+            <div class="task-actions">
+              <button type="button" class="btn-edit">Edit</button>
+              <button type="button" class="btn-delete">Delete</button>
+            </div>
+          </li>
+
+          <li class="task-item">
+            <div class="task-info">
+              <input type="checkbox" id="task-3">
+              <label for="task-3" class="task-title">Style the layout with CSS Flexbox</label>
+              <span class="badge priority-medium">Medium</span>
+              <span class="due-date">Due: 2026-12-31</span>
+            </div>
+            <div class="task-actions">
+              <button type="button" class="btn-edit">Edit</button>
+              <button type="button" class="btn-delete">Delete</button>
+            </div>
+          </li>
+
+          <li class="task-item">
+            <div class="task-info">
+              <input type="checkbox" id="task-4">
+              <label for="task-4" class="task-title">Initialize Git and push to GitHub</label>
+              <span class="badge priority-high">High</span>
+              <span class="due-date">Due: 2027-01-01</span>
+            </div>
+            <div class="task-actions">
+              <button type="button" class="btn-edit">Edit</button>
+              <button type="button" class="btn-delete">Delete</button>
+            </div>
+          </li>
+
+          <li class="task-item completed">
+            <div class="task-info">
+              <input type="checkbox" id="task-5" checked>
+              <label for="task-5" class="task-title">Install VS Code and Git on laptop</label>
+              <span class="badge priority-low">Low</span>
+              <span class="due-date">Due: 2026-12-27</span>
+            </div>
+            <div class="task-actions">
+              <button type="button" class="btn-edit">Edit</button>
+              <button type="button" class="btn-delete">Delete</button>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 My Daily Tasks | DigiSkills MERN Stack Exercise 1</p>
+    </footer>
+  </div>
+</body>
+</html>
