@@ -133,21 +133,3 @@ input[type="checkbox"]:checked::after { content: "✓"; color: #fff; font-size: 
 .actions .btn-delete:hover { background: #fef2f2; border-color: var(--danger); color: var(--danger); }
 
 .app-footer { text-align: center; padding: 2rem 1rem; font-size: .85rem; color: var(--muted); }
-
-@media (max-width: 768px) {
-  .task-form { grid-template-columns: minmax(0, 1fr); }
-  .task { grid-template-columns: auto minmax(0, 1fr); align-items: start; }
-  .actions { grid-column: 2; }
-}
-
-@media (max-width: 480px) {
-  .composer { padding: 1.1rem; }
-  .task { padding: 1rem; gap: .75rem; }
-  .filters { width: 100%; }
-  .filter { flex: 1; padding-inline: .5rem; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  * { transition: none !important; }
-  .task:hover, .btn-add:hover { transform: none; }
-}
