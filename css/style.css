@@ -1,0 +1,167 @@
+:root {
+    --primary: #2563eb;
+    --primary-dark: #1d4ed8;
+    --background: #f4f7fb;
+    --surface: #ffffff;
+    --text: #1f2937;
+    --muted: #6b7280;
+    --border: #dbe3ef;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--text);
+    background: var(--background);
+}
+
+.app-header,
+footer {
+    text-align: center;
+    background: var(--primary);
+    color: #ffffff;
+}
+
+.app-header {
+    padding: 24px 16px;
+}
+
+.app-header h1 {
+    margin: 0 0 6px;
+}
+
+.app-header p {
+    margin: 0 0 8px;
+    font-weight: bold;
+}
+
+.container {
+    width: min(900px, calc(100% - 32px));
+    margin: 32px auto;
+    flex: 1;
+}
+
+.task-form,
+.task-list {
+    padding: 24px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    box-shadow: 0 4px 14px rgba(31, 41, 55, 0.08);
+}
+
+.task-form {
+    margin-bottom: 24px;
+}
+
+.task-form h2,
+.task-list h2 {
+    margin-top: 0;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr auto;
+    gap: 16px;
+    align-items: end;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input,
+select,
+button {
+    min-height: 42px;
+    border-radius: 6px;
+    font: inherit;
+}
+
+input,
+select {
+    width: 100%;
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+}
+
+button {
+    border: 0;
+    padding: 8px 16px;
+    background: var(--primary);
+    color: #ffffff;
+    cursor: pointer;
+}
+
+button:hover {
+    background: var(--primary-dark);
+}
+
+.list-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.list-heading h2 {
+    margin-right: auto;
+}
+
+.list-heading select {
+    width: auto;
+}
+
+.task-list ul {
+    margin: 16px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.task-list li {
+    padding: 14px;
+    border-bottom: 1px solid var(--border);
+}
+
+.task-list li:last-child {
+    border-bottom: 0;
+}
+
+footer {
+    padding: 12px;
+}
+
+footer p {
+    margin: 4px 0;
+}
+
+@media (max-width: 700px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .list-heading {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .list-heading h2 {
+        width: 100%;
+    }
+
+    .list-heading select {
+        width: 100%;
+    }
+}
