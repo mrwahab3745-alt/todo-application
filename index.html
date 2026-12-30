@@ -2,126 +2,118 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Daily Tasks</title>
-  <!-- Uncomment the line below in Part 2 -->
-  <!-- <link rel="stylesheet" href="css/style.css"> -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CheckmarkD | My Daily Tasks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <div class="container">
-    <header>
+  <header class="app-header">
+    <div class="wrap">
+      <p class="brand"><span class="brand-mark" aria-hidden="true">✓</span> CheckmarkD</p>
       <h1>My Daily Tasks</h1>
-      <p>Organize and track your daily tasks efficiently.</p>
-    </header>
+      <p class="tagline">Plan the day, then tick it off.</p>
+    </div>
+  </header>
 
-    <main>
-      <!-- Add Task Form -->
-      <section class="form-section" aria-label="Add a new task">
-        <form class="task-form">
-          <div class="form-group title-group">
-            <label for="task-title">Task Title</label>
-            <input type="text" id="task-title" placeholder="Enter a new task..." required>
+  <main class="wrap">
+    <section class="composer" aria-labelledby="add-heading">
+      <h2 id="add-heading">Add a new task</h2>
+      <form class="task-form" action="#" method="get">
+        <div class="field field-title">
+          <label for="title">Task title</label>
+          <input type="text" id="title" name="title" placeholder="What needs doing?" required>
+        </div>
+        <div class="field">
+          <label for="due">Due date</label>
+          <input type="date" id="due" name="due" required>
+        </div>
+        <div class="field">
+          <label for="priority">Priority</label>
+          <select id="priority" name="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-add">Add Task</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="tasks-heading">
+      <div class="list-header">
+        <h2 id="tasks-heading">Tasks</h2>
+        <div class="filters" role="group" aria-label="Filter tasks">
+          <button type="button" class="filter active" aria-pressed="true">All</button>
+          <button type="button" class="filter" aria-pressed="false">Active</button>
+          <button type="button" class="filter" aria-pressed="false">Completed</button>
+        </div>
+      </div>
+
+      <ul class="task-list">
+        <li class="task">
+          <input type="checkbox" id="t1">
+          <div class="task-body">
+            <label for="t1">Finish the MERN Stack Todo exercise</label>
+            <p class="meta"><span class="badge high">High</span> Due <time datetime="2026-12-31">31 Dec 2026</time></p>
           </div>
-
-          <div class="form-group">
-            <label for="due-date">Due Date</label>
-            <input type="date" id="due-date" required>
+          <div class="actions">
+            <button type="button" class="btn-edit" aria-label="Edit: Finish the MERN Stack Todo exercise">✎ Edit</button>
+            <button type="button" class="btn-delete" aria-label="Delete: Finish the MERN Stack Todo exercise">✕ Delete</button>
           </div>
-
-          <div class="form-group">
-            <label for="priority">Priority</label>
-            <select id="priority">
-              <option value="low">Low</option>
-              <option value="medium" selected>Medium</option>
-              <option value="high">High</option>
-            </select>
+        </li>
+        <li class="task">
+          <input type="checkbox" id="t2">
+          <div class="task-body">
+            <label for="t2">Revise JavaScript array methods</label>
+            <p class="meta"><span class="badge medium">Medium</span> Due <time datetime="2027-01-02">2 Jan 2027</time></p>
           </div>
+          <div class="actions">
+            <button type="button" class="btn-edit" aria-label="Edit: Revise JavaScript array methods">✎ Edit</button>
+            <button type="button" class="btn-delete" aria-label="Delete: Revise JavaScript array methods">✕ Delete</button>
+          </div>
+        </li>
+        <li class="task">
+          <input type="checkbox" id="t3" checked>
+          <div class="task-body">
+            <label for="t3">Set up the project folder structure</label>
+            <p class="meta"><span class="badge low">Low</span> Due <time datetime="2026-12-28">28 Dec 2026</time></p>
+          </div>
+          <div class="actions">
+            <button type="button" class="btn-edit" aria-label="Edit: Set up the project folder structure">✎ Edit</button>
+            <button type="button" class="btn-delete" aria-label="Delete: Set up the project folder structure">✕ Delete</button>
+          </div>
+        </li>
+        <li class="task">
+          <input type="checkbox" id="t4">
+          <div class="task-body">
+            <label for="t4">Push Checkmarkd to GitHub</label>
+            <p class="meta"><span class="badge high">High</span> Due <time datetime="2027-01-04">4 Jan 2027</time></p>
+          </div>
+          <div class="actions">
+            <button type="button" class="btn-edit" aria-label="Edit: Push Checkmarkd to GitHub">✎ Edit</button>
+            <button type="button" class="btn-delete" aria-label="Delete: Push Checkmarkd to GitHub">✕ Delete</button>
+          </div>
+        </li>
+        <li class="task">
+          <input type="checkbox" id="t5" checked>
+          <div class="task-body">
+            <label for="t5">Watch the DigiSkills CSS Flexbox lecture</label>
+            <p class="meta"><span class="badge medium">Medium</span> Due <time datetime="2026-12-29">29 Dec 2026</time></p>
+          </div>
+          <div class="actions">
+            <button type="button" class="btn-edit" aria-label="Edit: Watch the DigiSkills CSS Flexbox lecture">✎ Edit</button>
+            <button type="button" class="btn-delete" aria-label="Delete: Watch the DigiSkills CSS Flexbox lecture">✕ Delete</button>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
 
-          <button type="submit" class="btn-add">Add Task</button>
-        </form>
-      </section>
-
-      <!-- Filter Buttons -->
-      <section class="filter-section" aria-label="Filter tasks">
-        <button type="button" class="filter-btn active">All</button>
-        <button type="button" class="filter-btn">Active</button>
-        <button type="button" class="filter-btn">Completed</button>
-      </section>
-
-      <!-- Task List (5 Sample Tasks) -->
-      <section class="task-list-section" aria-label="Task list">
-        <ul class="task-list">
-          <li class="task-item">
-            <div class="task-info">
-              <input type="checkbox" id="task-1">
-              <label for="task-1" class="task-title">Complete HTML structure for Todo App</label>
-              <span class="badge priority-high">High</span>
-              <span class="due-date">Due: 2026-12-30</span>
-            </div>
-            <div class="task-actions">
-              <button type="button" class="btn-edit">Edit</button>
-              <button type="button" class="btn-delete">Delete</button>
-            </div>
-          </li>
-
-          <li class="task-item completed">
-            <div class="task-info">
-              <input type="checkbox" id="task-2" checked>
-              <label for="task-2" class="task-title">Watch DigiSkills Week 1 Lecture</label>
-              <span class="badge priority-low">Low</span>
-              <span class="due-date">Due: 2026-12-28</span>
-            </div>
-            <div class="task-actions">
-              <button type="button" class="btn-edit">Edit</button>
-              <button type="button" class="btn-delete">Delete</button>
-            </div>
-          </li>
-
-          <li class="task-item">
-            <div class="task-info">
-              <input type="checkbox" id="task-3">
-              <label for="task-3" class="task-title">Style the layout with CSS Flexbox</label>
-              <span class="badge priority-medium">Medium</span>
-              <span class="due-date">Due: 2026-12-31</span>
-            </div>
-            <div class="task-actions">
-              <button type="button" class="btn-edit">Edit</button>
-              <button type="button" class="btn-delete">Delete</button>
-            </div>
-          </li>
-
-          <li class="task-item">
-            <div class="task-info">
-              <input type="checkbox" id="task-4">
-              <label for="task-4" class="task-title">Initialize Git and push to GitHub</label>
-              <span class="badge priority-high">High</span>
-              <span class="due-date">Due: 2027-01-01</span>
-            </div>
-            <div class="task-actions">
-              <button type="button" class="btn-edit">Edit</button>
-              <button type="button" class="btn-delete">Delete</button>
-            </div>
-          </li>
-
-          <li class="task-item completed">
-            <div class="task-info">
-              <input type="checkbox" id="task-5" checked>
-              <label for="task-5" class="task-title">Install VS Code and Git on laptop</label>
-              <span class="badge priority-low">Low</span>
-              <span class="due-date">Due: 2026-12-27</span>
-            </div>
-            <div class="task-actions">
-              <button type="button" class="btn-edit">Edit</button>
-              <button type="button" class="btn-delete">Delete</button>
-            </div>
-          </li>
-        </ul>
-      </section>
-    </main>
-
-    <footer>
-      <p>&copy; 2026 My Daily Tasks | DigiSkills MERN Stack Exercise 1</p>
-    </footer>
-  </div>
+  <footer class="app-footer">
+    <p>CheckmarkD &copy;All Rights Reserved </p>
+  </footer>
 </body>
 </html>
