@@ -1,4 +1,4 @@
-# Do It - Todo Application
+# CheckmarkD - Todo Application
 
 A simple HTML and CSS todo application exercise from the DigiSkills MERN Full Stack Development course.
 
